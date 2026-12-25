@@ -1,24 +1,55 @@
-# Hi, I'm Enmanuel 👋
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Hi, I'm Enmanuel. I make small, free tools for everyday problems.">
+</p>
 
-I'm an engineer from Peru. I make small, free tools for everyday problems, for people who don't write code.
+<h2 align="center">PhoneQuiet</h2>
 
-## PhoneQuiet
+<p align="center">
+  <b>Is your Android phone showing ads out of nowhere?</b><br>
+  PhoneQuiet tells you which app is doing it, and lets you turn off
+  the ad apps your phone came with. No root, and you can undo it.
+</p>
 
-**Is your Android phone showing ads out of nowhere?** PhoneQuiet tells you which app is doing it, and lets you turn off the ad apps your phone came with. No root, and you can undo it.
+<p align="center">
+  <a href="https://github.com/Manueinstein-tech/phonequiet/releases/latest"><img src="assets/btn-download.svg" height="46" alt="Download for Windows"></a>
+  <a href="https://github.com/Manueinstein-tech/phonequiet"><img src="assets/btn-how.svg" height="46" alt="How it works"></a>
+  <a href="https://github.com/Manueinstein-tech/phonequiet/blob/main/README.es.md"><img src="assets/btn-es.svg" height="46" alt="En español"></a>
+</p>
 
-[**Download for Windows**](https://github.com/Manueinstein-tech/phonequiet/releases/latest) · [How it works](https://github.com/Manueinstein-tech/phonequiet) · [En español](https://github.com/Manueinstein-tech/phonequiet/blob/main/README.es.md)
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <img src="assets/step-connect.svg" width="72" alt=""><br>
+      <b>Connect</b><br>
+      Plug your phone into the computer.
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="assets/step-find.svg" width="72" alt=""><br>
+      <b>Find</b><br>
+      See which app showed the ad, and when.
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="assets/step-off.svg" width="72" alt=""><br>
+      <b>Turn off</b><br>
+      Silence the ad apps, or bring them back.
+    </td>
+  </tr>
+</table>
 
-![How to use PhoneQuiet](https://raw.githubusercontent.com/Manueinstein-tech/phonequiet/main/assets/how-to.gif)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Manueinstein-tech/phonequiet/main/assets/how-to.gif" width="720" alt="How to use PhoneQuiet, step by step">
+</p>
 
-## How you can help
+<h2 align="center">You can help</h2>
 
-- **Try it on your phone** and [tell me how it went](https://github.com/Manueinstein-tech/phonequiet/issues/new/choose). So far I have only tested it on a Redmi Note 14, so every other model helps.
-- **Leave a star** on the project if it was useful to you.
+<p align="center">
+  So far I have only tested it on a Redmi Note 14, so every other model helps.<br>
+  <a href="https://github.com/Manueinstein-tech/phonequiet/issues/new/choose"><b>Tell me how it went on your phone</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Manueinstein-tech/phonequiet"><b>Leave a star</b></a>
+</p>
 
-## Also
-
-I publish science news in Spanish at [enigmania.blog](https://enigmania.blog).
-
----
-
-🇵🇪 **En español:** soy ingeniero y hago herramientas gratuitas y sencillas para problemas de todos los días. Puedes escribirme en español o en inglés.
+<p align="center">
+  🇵🇪 Soy ingeniero y hago herramientas gratuitas y sencillas para problemas de todos los días.
+  Puedes escribirme en español o en inglés.
+</p>
