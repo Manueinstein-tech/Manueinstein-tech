@@ -2,7 +2,41 @@
   <img src="assets/header.svg" width="100%" alt="Hi, I'm Enmanuel. I make small, free tools for everyday problems.">
 </p>
 
-<h2 align="center">PhoneQuiet</h2>
+<h2>About me 👋</h2>
+
+🎓 &nbsp;Engineer from Peru 🇵🇪
+
+🧰 &nbsp;I make small, free tools for people who don't write code
+
+🗺️ &nbsp;I also work with maps, data and simulations
+
+💬 &nbsp;Write to me in English or Spanish
+
+<h2>Tools I use 👨‍💻</h2>
+
+<p>
+  <img src="assets/tech/python.svg" width="48" height="48" alt="Python" title="Python">
+  <img src="assets/tech/r.svg" width="48" height="48" alt="R" title="R">
+  <img src="assets/tech/matlab.svg" width="48" height="48" alt="MATLAB" title="MATLAB">
+  <img src="assets/tech/arduino.svg" width="48" height="48" alt="Arduino" title="Arduino">
+  <img src="assets/tech/html.svg" width="48" height="48" alt="HTML" title="HTML">
+  <img src="assets/tech/css.svg" width="48" height="48" alt="CSS" title="CSS">
+  <img src="assets/tech/javascript.svg" width="48" height="48" alt="JavaScript" title="JavaScript">
+  <img src="assets/tech/nodejs.svg" width="48" height="48" alt="Node.js" title="Node.js">
+  <img src="assets/tech/vscode.svg" width="48" height="48" alt="VS Code" title="VS Code">
+  <img src="assets/tech/git.svg" width="48" height="48" alt="Git" title="Git">
+  <img src="assets/tech/github.svg" width="48" height="48" alt="GitHub" title="GitHub">
+</p>
+
+<p>
+  <img src="assets/tech/qgis.svg" height="38" alt="QGIS">
+  <img src="assets/tech/arcgis.svg" height="38" alt="ArcGIS">
+  <img src="assets/tech/ansys.svg" height="38" alt="Ansys">
+</p>
+
+<h2>My project 🚀</h2>
+
+<h3 align="center">PhoneQuiet</h3>
 
 <p align="center">
   <b>Is your Android phone showing ads out of nowhere?</b><br>
@@ -40,16 +74,11 @@
   <img src="https://raw.githubusercontent.com/Manueinstein-tech/phonequiet/main/assets/how-to.gif" width="720" alt="How to use PhoneQuiet, step by step">
 </p>
 
-<h2 align="center">You can help</h2>
+<h2>Want to support me? ❤️</h2>
 
-<p align="center">
-  So far I have only tested it on a Redmi Note 14, so every other model helps.<br>
-  <a href="https://github.com/Manueinstein-tech/phonequiet/issues/new/choose"><b>Tell me how it went on your phone</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Manueinstein-tech/phonequiet"><b>Leave a star</b></a>
-</p>
+It's free, and it helps a lot. So far I have only tested PhoneQuiet on a Redmi Note 14.
 
-<p align="center">
-  🇵🇪 Soy ingeniero y hago herramientas gratuitas y sencillas para problemas de todos los días.
-  Puedes escribirme en español o en inglés.
+<p>
+  <a href="https://github.com/Manueinstein-tech/phonequiet"><img src="assets/btn-star.svg" height="46" alt="Leave a star"></a>
+  <a href="https://github.com/Manueinstein-tech/phonequiet/issues/new/choose"><img src="assets/btn-report.svg" height="46" alt="Tell me how it went on your phone"></a>
 </p>
