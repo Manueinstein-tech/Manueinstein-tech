@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Hi, I'm Enmanuel. I build all kinds of free tools. The first one: PhoneQuiet.">
+  <img src="assets/header.svg" width="100%" alt="Hi, I'm Enmanuel. I build all kinds of free tools. PhoneQuiet and AlbumHome.">
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 🧰 &nbsp;I build all kinds of free tools
 
-📱 &nbsp;The first one is **PhoneQuiet**, and more are on the way
+📱 &nbsp;So far: **PhoneQuiet** and **AlbumHome**. More are on the way
 
 🔭 &nbsp;Right now I work on scientific articles
 
@@ -47,7 +47,7 @@
   <img src="assets/tech/ansys.svg" height="38" alt="Ansys">
 </p>
 
-<h2>My first tool 🚀</h2>
+<h2>My tools 🚀</h2>
 
 <h3 align="center">PhoneQuiet</h3>
 
@@ -87,12 +87,31 @@
   <img src="https://raw.githubusercontent.com/Manueinstein-tech/phonequiet/main/assets/how-to.gif" width="720" alt="How to use PhoneQuiet, step by step">
 </p>
 
+<h3 align="center">AlbumHome</h3>
+
+<p align="center">
+  <b>Do you want your Google photos on your own computer?</b><br>
+  AlbumHome sorts the zip files Google gives you: it brings back dates
+  and places, builds your albums and tells you if a photo is missing.
+</p>
+
+<p align="center">
+  <a href="https://github.com/Manueinstein-tech/albumhome/releases/latest"><img src="assets/btn-download.svg" height="46" alt="Download for Windows"></a>
+  <a href="https://manueinstein-tech.github.io/albumhome/en/"><img src="assets/btn-web.svg" height="46" alt="Visit the website"></a>
+  <a href="https://manueinstein-tech.github.io/albumhome/"><img src="assets/btn-es.svg" height="46" alt="En español"></a>
+</p>
+
+<p align="center">
+  <a href="https://manueinstein-tech.github.io/albumhome/en/#use"><img src="assets/albumhome.gif" width="720" alt="How to use AlbumHome, step by step"></a>
+</p>
+
 <h2>Want to support me? ❤️</h2>
 
 It's free, and it helps a lot. So far I have only tested PhoneQuiet on a Redmi Note 14.
 
 <p>
-  <a href="https://github.com/Manueinstein-tech/phonequiet"><img src="assets/btn-star.svg" height="46" alt="Leave a star"></a>
+  <a href="https://github.com/Manueinstein-tech/phonequiet"><img src="assets/btn-star.svg" height="46" alt="Star PhoneQuiet"></a>
+  <a href="https://github.com/Manueinstein-tech/albumhome"><img src="assets/btn-star-album.svg" height="46" alt="Star AlbumHome"></a>
   <a href="https://github.com/Manueinstein-tech/phonequiet/issues/new/choose"><img src="assets/btn-report.svg" height="46" alt="Tell me how it went on your phone"></a>
 </p>
 
