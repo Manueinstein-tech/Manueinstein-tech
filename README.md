@@ -59,8 +59,8 @@
 
 <p align="center">
   <a href="https://github.com/Manueinstein-tech/phonequiet/releases/latest"><img src="assets/btn-download.svg" height="46" alt="Download for Windows"></a>
-  <a href="https://github.com/Manueinstein-tech/phonequiet"><img src="assets/btn-how.svg" height="46" alt="How it works"></a>
-  <a href="https://github.com/Manueinstein-tech/phonequiet/blob/main/README.es.md"><img src="assets/btn-es.svg" height="46" alt="En español"></a>
+  <a href="https://manueinstein-tech.github.io/phonequiet/en/"><img src="assets/btn-web.svg" height="46" alt="Visit the website"></a>
+  <a href="https://manueinstein-tech.github.io/phonequiet/"><img src="assets/btn-es.svg" height="46" alt="En español"></a>
 </p>
 
 <table align="center">
