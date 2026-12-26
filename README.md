@@ -14,6 +14,10 @@
 
 📱 &nbsp;The first one is **PhoneQuiet**, and more are on the way
 
+🔭 &nbsp;Right now I work on scientific articles
+
+🌱 &nbsp;I'm learning data science at **BREIT**, Peru
+
 🗺️ &nbsp;I also work with maps, data and simulations
 
 💬 &nbsp;Write to me in English or Spanish
