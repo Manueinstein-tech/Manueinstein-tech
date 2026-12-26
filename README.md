@@ -2,6 +2,10 @@
   <img src="assets/header.svg" width="100%" alt="Hi, I'm Enmanuel. I make small, free tools for everyday problems.">
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/enmanuel-aliaga-villanueva-5a9365213/"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"></a>
+</p>
+
 <h2>About me 👋</h2>
 
 🎓 &nbsp;Engineer from Peru 🇵🇪
@@ -31,6 +35,9 @@
 <p>
   <img src="assets/tech/qgis.svg" height="38" alt="QGIS">
   <img src="assets/tech/arcgis.svg" height="38" alt="ArcGIS">
+  <img src="assets/tech/solidworks.svg" height="38" alt="SolidWorks">
+  <img src="assets/tech/revit.svg" height="38" alt="Revit">
+  <img src="assets/tech/civil3d.svg" height="38" alt="Civil 3D">
   <img src="assets/tech/ansys.svg" height="38" alt="Ansys">
 </p>
 
@@ -81,4 +88,13 @@ It's free, and it helps a lot. So far I have only tested PhoneQuiet on a Redmi N
 <p>
   <a href="https://github.com/Manueinstein-tech/phonequiet"><img src="assets/btn-star.svg" height="46" alt="Leave a star"></a>
   <a href="https://github.com/Manueinstein-tech/phonequiet/issues/new/choose"><img src="assets/btn-report.svg" height="46" alt="Tell me how it went on your phone"></a>
+</p>
+
+<h2>GitHub 📊</h2>
+
+<p align="center">
+  <img src="assets/stats/stats.svg" width="400" alt="My GitHub stats">
+  <img src="assets/stats/languages.svg" width="400" alt="Most used languages">
+  <img src="assets/stats/streak.svg" width="400" alt="Contributions and streak">
+  <img src="assets/stats/trophies.svg" width="400" alt="Milestones">
 </p>
