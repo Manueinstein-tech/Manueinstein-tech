@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Hi, I'm Enmanuel. I make small, free tools for everyday problems.">
+  <img src="assets/header.svg" width="100%" alt="Hi, I'm Enmanuel. I build all kinds of free tools. The first one: PhoneQuiet.">
 </p>
 
 <p align="center">
@@ -10,7 +10,9 @@
 
 🎓 &nbsp;Engineer from Peru 🇵🇪
 
-🧰 &nbsp;I make small, free tools for people who don't write code
+🧰 &nbsp;I build all kinds of free tools
+
+📱 &nbsp;The first one is **PhoneQuiet**, and more are on the way
 
 🗺️ &nbsp;I also work with maps, data and simulations
 
@@ -41,7 +43,7 @@
   <img src="assets/tech/ansys.svg" height="38" alt="Ansys">
 </p>
 
-<h2>My project 🚀</h2>
+<h2>My first tool 🚀</h2>
 
 <h3 align="center">PhoneQuiet</h3>
 
